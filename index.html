@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header>
+        <div class="header-content">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+            </svg>
+            <h1>Expense Tracker</h1>
+        </div>
+    </header>
+
+    <main> 
+        <section class="kotak-form">
+            <h2>Tambah Pengeluaran</h2>
+
+            <div id="validation-alert" class="hidden">
+                Harap isi nama dan nominal pengeluaran!
+            </div>
+
+            <form id="expense-form">
+                <div class="form-group">
+                    <label>Nama Pengeluaran</label>
+                    <input type="text" id="expense-name" placeholder="Contoh: Makan Siang">
+                </div>
+
+                <div class="form-group">
+                    <label>Nominal / Harga (Rp)</label>
+                    <input type="number" id="expense-amount" placeholder="Contoh: 25000">
+                </div>
+
+                <button type="submit"><strong>+</strong> Simpan Data</button>
+            </form>
+        </section>
+
+        <section class="kotak-daftar">
+            <div class="daftar-header">
+                <h2>Daftar Pengeluaran</h2>
+                <span id="total-badge">Rp 0</span>
+            </div>
+
+            <div id="expense-list"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
